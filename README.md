@@ -23,7 +23,7 @@ I am a Computer Science student passionate about Data Science, Artificial Intell
 
 ### 📊 Data Science & Machine Learning
 
-- Python, NumPy, Pandas
+- Python, Pandas, NumPy
 - Data Cleaning, EDA, and Data Visualization
 - Scikit-learn and Statistical Analysis
 - Machine Learning and Deep Learning
